@@ -1,0 +1,102 @@
+[
+  {
+    "mentor_id": "M001",
+    "name": "John Tan",
+    "expertise": ["AI", "Fundraising", "Business Strategy"],
+    "industry": "FinTech",
+    "years_experience": 12,
+    "startup_stage": "Seed",
+    "language": ["English", "Chinese"],
+    "availability": true
+  },
+  {
+    "mentor_id": "M002",
+    "name": "Sarah Lim",
+    "expertise": ["Marketing", "Branding", "Growth Strategy"],
+    "industry": "E-Commerce",
+    "years_experience": 8,
+    "startup_stage": "MVP",
+    "language": ["English", "BM"],
+    "availability": true
+  },
+  {
+    "mentor_id": "M003",
+    "name": "David Wong",
+    "expertise": ["Cybersecurity", "Cloud", "DevOps"],
+    "industry": "Technology",
+    "years_experience": 15,
+    "startup_stage": "Growth",
+    "language": ["English"],
+    "availability": true
+  },
+  {
+    "mentor_id": "M004",
+    "name": "Nur Aisyah",
+    "expertise": ["UI/UX", "Product Design", "User Research"],
+    "industry": "EdTech",
+    "years_experience": 6,
+    "startup_stage": "Idea",
+    "language": ["English", "BM"],
+    "availability": true
+  },
+  {
+    "mentor_id": "M005",
+    "name": "Michael Lee",
+    "expertise": ["Healthcare Innovation", "Operations", "Partnerships"],
+    "industry": "HealthTech",
+    "years_experience": 10,
+    "startup_stage": "Series A",
+    "language": ["English", "Chinese"],
+    "availability": true
+  },
+  {
+    "mentor_id": "M006",
+    "name": "Emily Chua",
+    "expertise": ["Machine Learning", "Data Analytics"],
+    "industry": "AI",
+    "years_experience": 9,
+    "startup_stage": "MVP",
+    "language": ["English"],
+    "availability": true
+  },
+  {
+    "mentor_id": "M007",
+    "name": "Daniel Ong",
+    "expertise": ["Mobile App", "Product Scaling"],
+    "industry": "Technology",
+    "years_experience": 11,
+    "startup_stage": "Growth",
+    "language": ["English", "Chinese"],
+    "availability": true
+  },
+  {
+    "mentor_id": "M008",
+    "name": "Lisa Goh",
+    "expertise": ["Digital Marketing", "SEO", "Content Strategy"],
+    "industry": "E-Commerce",
+    "years_experience": 7,
+    "startup_stage": "Seed",
+    "language": ["English", "BM"],
+    "availability": true
+  },
+  {
+    "mentor_id": "M009",
+    "name": "Aaron Yap",
+    "expertise": ["Investment", "Pitching", "Startup Finance"],
+    "industry": "FinTech",
+    "years_experience": 14,
+    "startup_stage": "Series A",
+    "language": ["English"],
+    "availability": true
+  },
+  {
+    "mentor_id": "M010",
+    "name": "Farah Nordin",
+    "expertise": ["Education Technology", "Learning Systems"],
+    "industry": "EdTech",
+    "years_experience": 10,
+    "startup_stage": "MVP",
+    "language": ["English", "BM"],
+    "availability": true
+  }
+]

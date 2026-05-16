@@ -1,0 +1,92 @@
+[
+  {
+    "startup_id": "S001",
+    "startup_name": "FinMate",
+    "industry": "FinTech",
+    "problem_statement": "SMEs struggle with financial planning.",
+    "goals": "Need mentorship in fundraising and AI automation.",
+    "funding_stage": "Seed",
+    "team_size": 5
+  },
+  {
+    "startup_id": "S002",
+    "startup_name": "Learnify",
+    "industry": "EdTech",
+    "problem_statement": "Students lack engagement in online learning.",
+    "goals": "Need product design and UX mentorship.",
+    "funding_stage": "Bootstrapped",
+    "team_size": 3
+  },
+  {
+    "startup_id": "S003",
+    "startup_name": "MediTrack",
+    "industry": "HealthTech",
+    "problem_statement": "Hospitals face inefficient appointment tracking.",
+    "goals": "Need operational scaling guidance.",
+    "funding_stage": "Series A",
+    "team_size": 12
+  },
+  {
+    "startup_id": "S004",
+    "startup_name": "CloudShield",
+    "industry": "Technology",
+    "problem_statement": "SMEs lack affordable cybersecurity tools.",
+    "goals": "Need cloud and DevOps mentorship.",
+    "funding_stage": "MVP",
+    "team_size": 7
+  },
+  {
+    "startup_id": "S005",
+    "startup_name": "ShopBoost",
+    "industry": "E-Commerce",
+    "problem_statement": "Online sellers struggle with customer retention.",
+    "goals": "Need marketing and branding guidance.",
+    "funding_stage": "Seed",
+    "team_size": 4
+  },
+  {
+    "startup_id": "S006",
+    "startup_name": "HealthSync",
+    "industry": "HealthTech",
+    "problem_statement": "Patients forget medication schedules.",
+    "goals": "Need AI healthcare innovation mentorship.",
+    "funding_stage": "MVP",
+    "team_size": 6
+  },
+  {
+    "startup_id": "S007",
+    "startup_name": "PitchFlow",
+    "industry": "FinTech",
+    "problem_statement": "Founders struggle creating investor-ready pitch decks.",
+    "goals": "Need fundraising and investor pitching mentorship.",
+    "funding_stage": "Idea",
+    "team_size": 2
+  },
+  {
+    "startup_id": "S008",
+    "startup_name": "StudySphere",
+    "industry": "EdTech",
+    "problem_statement": "Students need personalized learning paths.",
+    "goals": "Need AI and learning system mentorship.",
+    "funding_stage": "Seed",
+    "team_size": 5
+  },
+  {
+    "startup_id": "S009",
+    "startup_name": "RetailNova",
+    "industry": "E-Commerce",
+    "problem_statement": "Retail businesses lack effective digital campaigns.",
+    "goals": "Need growth marketing expertise.",
+    "funding_stage": "MVP",
+    "team_size": 4
+  },
+  {
+    "startup_id": "S010",
+    "startup_name": "SmartOps",
+    "industry": "AI",
+    "problem_statement": "Companies struggle automating repetitive workflows.",
+    "goals": "Need system architecture and AI scaling guidance.",
+    "funding_stage": "Series A",
+    "team_size": 10
+  }
+]
